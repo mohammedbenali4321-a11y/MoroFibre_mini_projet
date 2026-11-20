@@ -4,6 +4,6 @@ Major: Artificial Intelligence
 
 Specialization: Data Analyst
 
-Group: 201
+Group(2): 201
 
 Lab Date: October(10) 24, 2026 / 1:01 ⏳🌉🌛
